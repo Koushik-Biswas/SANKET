@@ -1,0 +1,14 @@
+{
+  "name": "sanket",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SANKET - AI-powered hyperlocal flash-flood forecasting & evacuation decision support (SIH26192 prototype)",
+  "scripts": {
+    "install-all": "npm install --prefix server && npm install --prefix client",
+    "build": "npm run install-all && npm run build --prefix client",
+    "start": "npm start --prefix server",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client"
+  },
+  "engines": { "node": ">=18" }
+}
