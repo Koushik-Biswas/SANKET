@@ -15,7 +15,7 @@ Set `MONGO_URI` (see `server/.env.example`) to persist alerts, audit log and fie
 
 ## Deploy
 - **Render / Railway / Heroku:** build `npm run build`, start `npm start`, env `MONGO_URI`. `render.yaml` included.
-- **Docker:** `docker build -t sanket . && docker run -p 5000:5000 -e MONGO_URI=... sanket`
+- **Docker:** `docker build -f docker/Dockerfile -t sanket . && docker run -p 5000:5000 -e MONGO_URI=... sanket`
 
 ## What's inside
 - **Engine** (`server/src/engine.js`): synthetic rainfall, SCS Curve Number runoff, linear-reservoir routing to a river stage index, separate upstream-surge (GLOF) trigger, village risk = probability x impact, Watch/Warning/Evacuate tiers with hysteresis, Dijkstra risk-weighted routing, capacity-aware shelter allocation, multilingual drafts (en/bn/hi/ne), CAP 1.2 XML.
